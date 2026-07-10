@@ -1,0 +1,620 @@
+/* ============================================================
+   Habits.css — Bloom Design System
+   Mobile-first · 390px base · Plain CSS
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Root container ── */
+.habits-screen {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f8fafc;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #253746;
+  padding-bottom: 90px;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ============================================================
+   TOP BAR
+   ============================================================ */
+.habits-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 12px;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #f0f4f8;
+}
+
+.habits-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Hamburger button */
+.habits-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 28px;
+  height: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.habits-menu-line {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: #253746;
+  border-radius: 2px;
+}
+
+.habits-logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #59c89b;
+  letter-spacing: -0.3px;
+}
+
+/* Daily score badge */
+.habits-score-badge {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  background: #ffffff;
+  border: 1.5px solid #59c89b;
+  border-radius: 20px;
+  padding: 5px 14px;
+}
+
+.habits-score-num {
+  font-size: 15px;
+  font-weight: 800;
+  color: #253746;
+  line-height: 1;
+}
+
+.habits-score-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: #59c89b;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+/* ============================================================
+   GREETING
+   ============================================================ */
+.habits-greeting {
+  padding: 22px 20px 10px;
+}
+
+.habits-greeting-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #253746;
+  line-height: 1.25;
+  letter-spacing: -0.3px;
+}
+
+.habits-greeting-sub {
+  font-size: 13.5px;
+  color: #667085;
+  margin-top: 5px;
+  line-height: 1.5;
+}
+
+/* ============================================================
+   COMPLETION RATE CARD
+   ============================================================ */
+.habits-completion-card {
+  margin: 6px 20px 14px;
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 18px 18px 16px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.habits-completion-header {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 10px;
+}
+
+.habits-completion-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.habits-completion-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+.habits-completion-body {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.habits-completion-pct {
+  font-size: 34px;
+  font-weight: 800;
+  color: #253746;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+.habits-completion-delta {
+  font-size: 12px;
+  font-weight: 600;
+  color: #59c89b;
+}
+
+.habits-completion-copy {
+  font-size: 13px;
+  color: #667085;
+  line-height: 1.55;
+  margin-bottom: 12px;
+}
+
+.habits-completion-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Tags */
+.habits-tag {
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 5px 14px;
+  line-height: 1;
+}
+
+.habits-tag.outline {
+  border: 1.5px solid #d1d9e0;
+  color: #253746;
+  background: transparent;
+}
+
+.habits-tag.plain {
+  background: none;
+  color: #667085;
+}
+
+/* ============================================================
+   STREAK CARD
+   ============================================================ */
+.habits-streak-card {
+  margin: 0 20px 20px;
+  background: linear-gradient(145deg, #59c89b, #3dae84);
+  border-radius: 24px;
+  padding: 26px 20px;
+  box-shadow: 0 6px 22px rgba(89, 200, 155, 0.32);
+}
+
+.habits-streak-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.habits-streak-flame {
+  font-size: 32px;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.habits-streak-num {
+  font-size: 52px;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.habits-streak-title {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.9);
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.habits-streak-best {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.75);
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 20px;
+  padding: 5px 16px;
+  margin-top: 10px;
+}
+
+/* ============================================================
+   SHARED SECTION WRAPPER
+   ============================================================ */
+.habits-section {
+  padding: 0 20px 24px;
+}
+
+.habits-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.habits-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #253746;
+}
+
+.habits-manage-btn {
+  background: none;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: #59c89b;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* ============================================================
+   HABIT GRID
+   ============================================================ */
+.habits-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* Individual habit card */
+.habits-habit-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 18px 14px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle top-edge color accent per habit */
+.habits-habit-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: 20px 20px 0 0;
+}
+
+.habits-color-blue::before   { background: #59c89b; }
+.habits-color-green::before  { background: #59c89b; }
+.habits-color-purple::before { background: #a89bff; }
+.habits-color-teal::before   { background: #2e6b58; }
+.habits-color-indigo::before { background: #7a9fdb; }
+
+/* Ring + icon stack */
+.habits-ring-wrap {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.habit-ring-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.habits-ring-icon {
+  position: relative;
+  font-size: 22px;
+  line-height: 1;
+  z-index: 1;
+}
+
+/* Habit name */
+.habits-habit-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: #253746;
+  text-align: center;
+  line-height: 1.3;
+}
+
+/* Status line */
+.habits-habit-status {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #98a2b3;
+  text-align: center;
+}
+
+.habits-habit-status.completed {
+  color: #59c89b;
+  font-weight: 700;
+}
+
+/* ============================================================
+   WEEKLY TRENDS CARD
+   ============================================================ */
+.habits-trends-card {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 18px 18px 16px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.habits-trends-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.habits-trends-more {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 3px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 2px;
+}
+
+.habits-dot {
+  display: block;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #b0bec5;
+}
+
+.habits-trends-sub {
+  font-size: 13px;
+  color: #667085;
+  line-height: 1.55;
+  margin-bottom: 12px;
+}
+
+/* Legend */
+.habits-legend-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 16px;
+}
+
+.habits-legend-dot {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #59c89b;
+  flex-shrink: 0;
+}
+
+.habits-legend-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #667085;
+}
+
+/* Bar chart */
+.habits-bar-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 6px;
+  height: 100px;
+}
+
+.habits-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  height: 100%;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.habits-bar-track {
+  flex: 1;
+  width: 100%;
+  background: #f0f4f8;
+  border-radius: 6px 6px 0 0;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.habits-bar-fill {
+  width: 100%;
+  background: linear-gradient(180deg, #59c89b, #7ed6c3);
+  border-radius: 6px 6px 0 0;
+  min-height: 6px;
+  transition: height 0.4s ease;
+}
+
+.habits-bar-fill.active {
+  background: linear-gradient(180deg, #2e6b58, #3dae84);
+}
+
+.habits-bar-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+.habits-bar-label.active {
+  color: #2e6b58;
+  font-weight: 800;
+}
+
+/* ============================================================
+   MOTIVATIONAL CARD
+   ============================================================ */
+.habits-motive-card {
+  margin: 0 20px 16px;
+  background: linear-gradient(145deg, #2e6b58, #3dae84);
+  border-radius: 24px;
+  padding: 26px 24px;
+  box-shadow: 0 6px 22px rgba(46, 107, 88, 0.22);
+}
+
+.habits-motive-title {
+  font-size: 17px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+.habits-motive-body {
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.65;
+}
+
+/* ============================================================
+   EXPLORE JOURNAL CTA
+   ============================================================ */
+.habits-explore-row {
+  padding: 0 20px 28px;
+  display: flex;
+  justify-content: center;
+}
+
+.habits-explore-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 50px;
+  background: #2e6b58;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.2px;
+  box-shadow: 0 4px 16px rgba(46, 107, 88, 0.28);
+  transition: opacity 0.2s ease;
+}
+
+.habits-explore-btn:active {
+  opacity: 0.88;
+}
+
+/* ============================================================
+   BOTTOM NAVIGATION
+   ============================================================ */
+.habits-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 390px;
+  background: #ffffff;
+  border-top: 1px solid #f0f4f8;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 0 12px;
+  z-index: 200;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.habits-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 12px;
+  transition: background 0.15s;
+}
+
+.habits-nav-item:hover {
+  background: #f0faf5;
+}
+
+.habits-nav-item.active {
+  background: none;
+}
+
+.habits-nav-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.habits-nav-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+.habits-nav-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+.habits-nav-label.active-label {
+  color: #59c89b;
+}

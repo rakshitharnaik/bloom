@@ -1,0 +1,550 @@
+/* ============================================================
+   Tasks.css — Bloom Design System
+   Mobile-first · 390px base · Plain CSS
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Root container ── */
+.tasks-screen {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f8fafc;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #253746;
+  padding-bottom: 90px;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ============================================================
+   TOP BAR
+   ============================================================ */
+.tasks-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 12px;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #f0f4f8;
+}
+
+.tasks-topbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tasks-logo-icon {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.tasks-logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #59c89b;
+  letter-spacing: -0.3px;
+}
+
+.tasks-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tasks-coin-badge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #fff8e1;
+  border: 1px solid #f8c94a;
+  border-radius: 20px;
+  padding: 5px 12px;
+}
+
+.tasks-coin-icon {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.tasks-coin-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: #c89b00;
+}
+
+.tasks-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #e8f7f1;
+  border: 2px solid #59c89b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: #59c89b;
+}
+
+/* ============================================================
+   CALENDAR STRIP
+   ============================================================ */
+.tasks-calendar-section {
+  background: #ffffff;
+  padding: 16px 20px 18px;
+  border-bottom: 1px solid #f0f4f8;
+}
+
+.tasks-month-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.tasks-month-label {
+  font-size: 20px;
+  font-weight: 700;
+  color: #253746;
+  letter-spacing: -0.3px;
+}
+
+.tasks-month-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tasks-nav-arrow {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #98a2b3;
+  cursor: pointer;
+  padding: 2px 6px;
+  line-height: 1;
+  border-radius: 8px;
+  transition: background 0.15s;
+}
+
+.tasks-nav-arrow:hover {
+  background: #f0faf5;
+  color: #59c89b;
+}
+
+.tasks-day-strip {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+}
+
+.tasks-day-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 6px;
+  border-radius: 16px;
+  border: none;
+  background: #f4f7f9;
+  cursor: pointer;
+  transition: background 0.15s, box-shadow 0.15s;
+}
+
+.tasks-day-btn.active {
+  background: #2e6b58;
+  box-shadow: 0 4px 14px rgba(46, 107, 88, 0.28);
+}
+
+.tasks-day-short {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+.tasks-day-btn.active .tasks-day-short {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.tasks-day-num {
+  font-size: 18px;
+  font-weight: 800;
+  color: #253746;
+}
+
+.tasks-day-btn.active .tasks-day-num {
+  color: #ffffff;
+}
+
+/* ============================================================
+   FILTER TABS
+   ============================================================ */
+.tasks-tabs {
+  display: flex;
+  gap: 10px;
+  padding: 16px 20px 8px;
+}
+
+.tasks-tab-btn {
+  padding: 8px 20px;
+  border-radius: 50px;
+  border: 1.5px solid #e4eaf0;
+  background: #ffffff;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #667085;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.tasks-tab-btn.active {
+  background: #2e6b58;
+  border-color: #2e6b58;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(46, 107, 88, 0.2);
+}
+
+/* ============================================================
+   TASK CARDS
+   ============================================================ */
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px 20px 0;
+}
+
+.tasks-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 16px 16px 14px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  transition: opacity 0.2s;
+}
+
+.tasks-card.completed {
+  opacity: 0.6;
+}
+
+.tasks-card-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+/* Checkbox */
+.tasks-checkbox {
+  width: 22px;
+  height: 22px;
+  border-radius: 7px;
+  border: 2px solid #d1d9e0;
+  background: #ffffff;
+  flex-shrink: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.tasks-checkbox.checked {
+  background: #59c89b;
+  border-color: #59c89b;
+}
+
+/* Card info */
+.tasks-card-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.tasks-card-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #253746;
+  line-height: 1.35;
+}
+
+.tasks-card.completed .tasks-card-title {
+  text-decoration: line-through;
+  color: #98a2b3;
+}
+
+.tasks-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Priority dot */
+.tasks-priority-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.tasks-priority-dot.high {
+  background: #f04438;
+}
+
+.tasks-priority-dot.medium {
+  background: #f79009;
+}
+
+.tasks-priority-dot.low {
+  background: #17b26a;
+}
+
+/* Priority label */
+.tasks-priority-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.tasks-priority-label.high {
+  color: #f04438;
+}
+
+.tasks-priority-label.medium {
+  color: #f79009;
+}
+
+.tasks-priority-label.low {
+  color: #17b26a;
+}
+
+/* Category tag */
+.tasks-category-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border-radius: 20px;
+  padding: 3px 10px;
+  text-transform: uppercase;
+}
+
+.tasks-category-tag.study {
+  background: #e8f0fe;
+  color: #4a6cf7;
+}
+
+.tasks-category-tag.selfcare {
+  background: #fce8f3;
+  color: #d44f99;
+}
+
+.tasks-category-tag.work {
+  background: #e8f7f1;
+  color: #2e6b58;
+}
+
+/* Due label */
+.tasks-due-label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  color: #667085;
+}
+
+.tasks-due-icon {
+  font-size: 11px;
+  line-height: 1;
+}
+
+/* XP badge */
+.tasks-xp-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.tasks-xp-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.tasks-xp-text {
+  font-size: 11px;
+  font-weight: 700;
+  color: #c89b00;
+  white-space: nowrap;
+}
+
+/* Subtask progress bar */
+.tasks-subtask-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.tasks-subtask-bar-track {
+  flex: 1;
+  height: 5px;
+  background: #e8f7f1;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tasks-subtask-bar-fill {
+  height: 100%;
+  background: #59c89b;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+.tasks-subtask-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #98a2b3;
+  white-space: nowrap;
+}
+
+/* ============================================================
+   QUOTE + SPROUT BLOCK
+   ============================================================ */
+.tasks-quote-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 28px 32px 20px;
+  gap: 0;
+}
+
+.tasks-sprout-img {
+  width: 160px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 14px rgba(89, 200, 155, 0.2));
+}
+
+.tasks-quote-text {
+  font-size: 13px;
+  color: #3d5a6c;
+  line-height: 1.65;
+  font-style: italic;
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* ============================================================
+   FLOATING ACTION BUTTON
+   ============================================================ */
+.tasks-fab {
+  position: fixed;
+  bottom: 82px;
+  right: calc(50% - 195px + 16px);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #2e6b58;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(46, 107, 88, 0.35);
+  cursor: pointer;
+  z-index: 150;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.tasks-fab:active {
+  transform: scale(0.93);
+  box-shadow: 0 4px 12px rgba(46, 107, 88, 0.3);
+}
+
+.tasks-fab-icon {
+  font-size: 28px;
+  color: #ffffff;
+  line-height: 1;
+  margin-top: -2px;
+}
+
+/* ============================================================
+   BOTTOM NAVIGATION
+   ============================================================ */
+.tasks-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 390px;
+  background: #ffffff;
+  border-top: 1px solid #f0f4f8;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 0 12px;
+  z-index: 200;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.tasks-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 12px;
+  transition: background 0.15s;
+}
+
+.tasks-nav-item:hover {
+  background: #f0faf5;
+}
+
+.tasks-nav-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.tasks-nav-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+}
+
+.tasks-nav-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+.tasks-nav-label.active-label {
+  color: #59c89b;
+}

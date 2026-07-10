@@ -1,0 +1,514 @@
+/* ============================================================
+   Profile.css — Bloom Design System
+   Mobile-first · 390px base · Plain CSS
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Root container ── */
+.profile-screen {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f8fafc;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #253746;
+  padding-bottom: 90px;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ============================================================
+   TOP BAR
+   ============================================================ */
+.profile-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 14px;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #f0f4f8;
+}
+
+/* Hamburger */
+.profile-menu-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 8px;
+  transition: background 0.15s;
+}
+
+.profile-menu-btn:hover {
+  background: #f0faf5;
+}
+
+.profile-menu-line {
+  display: block;
+  width: 18px;
+  height: 2px;
+  background: #253746;
+  border-radius: 2px;
+}
+
+.profile-topbar-title {
+  font-size: 19px;
+  font-weight: 700;
+  color: #59c89b;
+  letter-spacing: -0.2px;
+}
+
+/* Top-right account icon button */
+.profile-topbar-avatar-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: background 0.15s;
+}
+
+.profile-topbar-avatar-btn:hover {
+  background: #f0faf5;
+}
+
+.profile-topbar-avatar-icon {
+  width: 26px;
+  height: 26px;
+  color: #253746;
+}
+
+/* ============================================================
+   PROFILE HERO SECTION
+   ============================================================ */
+.profile-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 28px 20px 24px;
+  background: #f8fafc;
+}
+
+/* ── Avatar ring ── */
+.profile-avatar-wrap {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  margin-bottom: 14px;
+}
+
+.profile-avatar-ring {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(145deg, #59c89b, #7ed6c3);
+}
+
+.profile-avatar-img-wrap {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #d0ede0;
+  border: 3px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-avatar-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-avatar-svg {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: block;
+}
+
+/* Verified badge */
+.profile-verified-badge {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  background: #253746;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+}
+
+.profile-verified-icon {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+/* Name & email */
+.profile-name {
+  font-size: 22px;
+  font-weight: 800;
+  color: #253746;
+  letter-spacing: -0.3px;
+  margin-bottom: 4px;
+  line-height: 1.2;
+}
+
+.profile-email {
+  font-size: 13.5px;
+  color: #667085;
+  margin-bottom: 22px;
+  font-weight: 400;
+}
+
+/* ── Stats card ── */
+.profile-stats-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 18px 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.profile-stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  flex: 1;
+}
+
+/* Stat icon bubble */
+.profile-stat-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-stat-icon-level {
+  background: #e8f7f1;
+}
+
+.profile-stat-icon-streak {
+  background: #e8f7f1;
+}
+
+.profile-stat-icon-xp {
+  background: #e8f7f1;
+}
+
+.profile-stat-svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+.profile-stat-value {
+  font-size: 17px;
+  font-weight: 800;
+  color: #253746;
+  line-height: 1;
+}
+
+.profile-stat-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+/* Divider between stat items */
+.profile-stat-divider {
+  width: 1px;
+  height: 44px;
+  background: #f0f4f8;
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   ACCOUNT & PREFERENCES SECTION
+   ============================================================ */
+.profile-section {
+  margin: 8px 20px 0;
+}
+
+.profile-section-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #98a2b3;
+  text-transform: uppercase;
+  padding: 0 4px;
+  margin-bottom: 10px;
+}
+
+/* ── Menu row items ── */
+.profile-menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 15px 18px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  transition: box-shadow 0.15s;
+}
+
+.profile-menu-item:hover {
+  box-shadow: 0 4px 16px rgba(89, 200, 155, 0.12);
+}
+
+.profile-menu-item-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Icon wrapper inside menu row */
+.profile-menu-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #f4f7f9;
+  flex-shrink: 0;
+  color: #667085;
+}
+
+.profile-item-svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.profile-menu-label {
+  font-size: 15px;
+  font-weight: 500;
+  color: #253746;
+}
+
+/* Chevron arrow */
+.profile-chevron-svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   TOGGLE SWITCH
+   ============================================================ */
+.profile-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.profile-toggle-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.profile-toggle-track {
+  width: 48px;
+  height: 28px;
+  border-radius: 20px;
+  background: #d1d9e0;
+  position: relative;
+  transition: background 0.25s ease;
+  display: flex;
+  align-items: center;
+  padding: 3px;
+}
+
+.profile-toggle-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  position: absolute;
+  left: 3px;
+  transition: left 0.25s ease, box-shadow 0.15s;
+}
+
+/* Checked state — label contains the input, so we use :has() */
+.profile-toggle:has(.profile-toggle-input:checked) .profile-toggle-track {
+  background: #59c89b;
+}
+
+.profile-toggle:has(.profile-toggle-input:checked) .profile-toggle-thumb {
+  left: calc(100% - 25px);
+}
+
+/* Focus ring for accessibility */
+.profile-toggle:has(.profile-toggle-input:focus-visible) .profile-toggle-track {
+  outline: 2px solid #59c89b;
+  outline-offset: 2px;
+}
+
+/* ============================================================
+   LOG OUT BUTTON
+   ============================================================ */
+.profile-logout-wrap {
+  padding: 20px 20px 8px;
+}
+
+.profile-logout-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 50px;
+  background: #fee2e2;
+  color: #dc2626;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.15s;
+  text-transform: uppercase;
+}
+
+.profile-logout-btn:hover {
+  background: #fecaca;
+}
+
+.profile-logout-btn:active {
+  opacity: 0.85;
+}
+
+.profile-logout-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: #dc2626;
+}
+
+/* ============================================================
+   BOTTOM NAVIGATION
+   ============================================================ */
+.profile-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 390px;
+  background: #ffffff;
+  border-top: 1px solid #f0f4f8;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 0 14px;
+  z-index: 200;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.profile-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 12px;
+  transition: background 0.15s;
+}
+
+.profile-nav-item:hover {
+  background: #f0faf5;
+}
+
+.profile-nav-svg {
+  width: 22px;
+  height: 22px;
+  color: #98a2b3;
+  display: block;
+}
+
+.profile-nav-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+/* Active nav item — pill style */
+.profile-nav-active {
+  background: none;
+}
+
+.profile-nav-active-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: #e8f7f1;
+  border-radius: 50px;
+  padding: 6px 18px;
+}
+
+.profile-nav-svg-active {
+  color: #253746;
+  width: 22px;
+  height: 22px;
+}
+
+.profile-nav-label-active {
+  color: #253746;
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}

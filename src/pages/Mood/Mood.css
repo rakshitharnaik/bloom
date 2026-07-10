@@ -1,0 +1,548 @@
+/* ============================================================
+   Mood.css — Bloom Design System
+   Mobile-first · 390px base · Plain CSS
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Root container ── */
+.mood-screen {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f8fafc;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #253746;
+  padding-bottom: 90px;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ============================================================
+   TOP BAR
+   ============================================================ */
+.mood-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 12px;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #f0f4f8;
+}
+
+.mood-topbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mood-logo-icon {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.mood-logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #59c89b;
+  letter-spacing: -0.3px;
+}
+
+.mood-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mood-coin-badge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #fff8e1;
+  border: 1px solid #f8c94a;
+  border-radius: 20px;
+  padding: 5px 12px;
+}
+
+.mood-coin-icon {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.mood-coin-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: #c89b00;
+}
+
+.mood-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #e8f7f1;
+  border: 2px solid #59c89b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: #59c89b;
+}
+
+/* ============================================================
+   GREETING
+   ============================================================ */
+.mood-greeting {
+  padding: 22px 20px 10px;
+}
+
+.mood-greeting-title {
+  font-size: 26px;
+  font-weight: 800;
+  color: #253746;
+  line-height: 1.25;
+  letter-spacing: -0.4px;
+}
+
+.mood-greeting-subtitle {
+  font-size: 13.5px;
+  color: #667085;
+  margin-top: 6px;
+}
+
+/* ============================================================
+   MOOD SELECTOR ROW
+   ============================================================ */
+.mood-selector-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 14px 20px 18px;
+}
+
+.mood-option {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: #f0f4f8;
+  border: 2px solid transparent;
+  border-radius: 18px;
+  padding: 14px 6px 12px;
+  cursor: pointer;
+  transition: border-color 0.18s, background 0.18s, box-shadow 0.18s;
+}
+
+.mood-option:hover {
+  background: #e8f7f1;
+  border-color: #b8e8d4;
+}
+
+.mood-option.active {
+  background: #2e6b58;
+  border-color: #2e6b58;
+  box-shadow: 0 4px 16px rgba(46, 107, 88, 0.28);
+}
+
+.mood-option-emoji {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.mood-option-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #667085;
+  letter-spacing: 0.1px;
+}
+
+.mood-option.active .mood-option-label {
+  color: #ffffff;
+}
+
+/* ============================================================
+   JOURNAL CARD
+   ============================================================ */
+.mood-journal-card {
+  margin: 0 20px 20px;
+}
+
+.mood-journal-heading {
+  font-size: 20px;
+  font-weight: 700;
+  color: #253746;
+  margin-bottom: 12px;
+  letter-spacing: -0.2px;
+}
+
+.mood-journal-inner {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 16px 18px 18px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.mood-journal-prompt {
+  font-size: 13px;
+  font-weight: 600;
+  color: #59c89b;
+  margin-bottom: 10px;
+}
+
+.mood-journal-textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: #f4f7f9;
+  border-radius: 14px;
+  padding: 14px 14px;
+  font-size: 14px;
+  color: #253746;
+  font-family: inherit;
+  line-height: 1.65;
+  resize: none;
+  transition: box-shadow 0.15s;
+}
+
+.mood-journal-textarea::placeholder {
+  color: #b0bec5;
+}
+
+.mood-journal-textarea:focus {
+  box-shadow: 0 0 0 2px #b8e8d4;
+  background: #f0faf5;
+}
+
+/* ============================================================
+   EMOTION TAGS
+   ============================================================ */
+.mood-tags-section {
+  padding: 0 20px 20px;
+}
+
+.mood-tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mood-tag {
+  padding: 9px 20px;
+  border-radius: 50px;
+  border: 1.5px solid #e4eaf0;
+  background: #ffffff;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #667085;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s;
+  line-height: 1;
+}
+
+.mood-tag:hover {
+  border-color: #b8e8d4;
+  background: #f0faf5;
+  color: #2e6b58;
+}
+
+.mood-tag.active {
+  background: #2e6b58;
+  border-color: #2e6b58;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(46, 107, 88, 0.22);
+}
+
+/* ============================================================
+   WEEKLY TRENDS
+   ============================================================ */
+.mood-trends-section {
+  margin: 0 20px 22px;
+}
+
+.mood-trends-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.mood-trends-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #253746;
+}
+
+.mood-trends-range {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #59c89b;
+}
+
+.mood-chart-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px 16px 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* Bar chart */
+.mood-bar-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 110px;
+  gap: 6px;
+}
+
+.mood-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  height: 100%;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* Track gives the bar a contained space and holds the tooltip */
+.mood-bar-track {
+  position: relative;
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.mood-bar-fill {
+  width: 100%;
+  background: #c8e6d9;
+  border-radius: 8px 8px 0 0;
+  min-height: 8px;
+  transition: height 0.4s ease;
+}
+
+.mood-bar-fill.active {
+  background: #2e6b58;
+}
+
+/* Tooltip label above active bar */
+.mood-bar-tooltip {
+  position: absolute;
+  top: -26px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #2e6b58;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 3px 8px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.mood-bar-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 4px solid transparent;
+  border-top-color: #2e6b58;
+}
+
+.mood-bar-day {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #98a2b3;
+  text-align: center;
+}
+
+/* ============================================================
+   RECOMMENDED FOR YOU
+   ============================================================ */
+.mood-recommended-section {
+  margin: 0 20px 24px;
+}
+
+.mood-recommended-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #253746;
+  margin-bottom: 14px;
+}
+
+/* Mindfulness card */
+.mood-rec-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 22px;
+  padding: 20px 18px;
+  margin-bottom: 14px;
+}
+
+.mood-rec-card.mindfulness {
+  background: #e8e3ff;
+}
+
+.mood-rec-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+  padding-right: 12px;
+}
+
+.mood-rec-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #7a6cf0;
+  text-transform: uppercase;
+}
+
+.mood-rec-name {
+  font-size: 20px;
+  font-weight: 800;
+  color: #2e2060;
+  line-height: 1.2;
+  letter-spacing: -0.3px;
+}
+
+.mood-rec-desc {
+  font-size: 13px;
+  color: #5a5280;
+  line-height: 1.45;
+}
+
+.mood-rec-play {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-shadow: 0 2px 10px rgba(122, 108, 240, 0.2);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.mood-rec-play:active {
+  transform: scale(0.92);
+  box-shadow: 0 1px 6px rgba(122, 108, 240, 0.15);
+}
+
+/* Motivational quote card */
+.mood-quote-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #f0faf5;
+  border-radius: 22px;
+  padding: 18px 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.mood-quote-plant {
+  flex-shrink: 0;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mood-quote-plant-img {
+  width: 56px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(89, 200, 155, 0.2));
+}
+
+.mood-quote-text {
+  font-size: 14px;
+  color: #3d5a6c;
+  line-height: 1.65;
+  font-style: italic;
+  flex: 1;
+}
+
+/* ============================================================
+   BOTTOM NAVIGATION
+   ============================================================ */
+.mood-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 390px;
+  background: #ffffff;
+  border-top: 1px solid #f0f4f8;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 0 12px;
+  z-index: 200;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.mood-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 14px;
+  border-radius: 12px;
+  transition: background 0.15s;
+}
+
+.mood-nav-item:hover {
+  background: #f0faf5;
+}
+
+.mood-nav-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.mood-nav-active-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+.mood-nav-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+.mood-nav-label.active-label {
+  color: #59c89b;
+}

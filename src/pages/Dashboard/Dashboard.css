@@ -1,0 +1,778 @@
+/* ============================================================
+   Dashboard.css — Bloom Design System
+   Mobile-first · 390px base · Plain CSS
+   ============================================================ */
+
+/* ── Reset / base ── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Root container ── */
+.dashboard {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f8fafc;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #253746;
+  padding-bottom: 90px; /* clear bottom nav */
+  overflow-x: hidden;
+}
+
+/* ============================================================
+   TOP BAR
+   ============================================================ */
+.dashboard-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 12px;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #f0f4f8;
+}
+
+.topbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.topbar-logo-icon {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.topbar-logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #59c89b;
+  letter-spacing: -0.3px;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.coin-badge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #fff8e1;
+  border: 1px solid #f8c94a;
+  border-radius: 20px;
+  padding: 5px 12px;
+}
+
+.coin-icon {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.coin-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: #c89b00;
+}
+
+.avatar-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #e8f7f1;
+  border: 2px solid #59c89b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: #59c89b;
+}
+
+/* ============================================================
+   GREETING
+   ============================================================ */
+.greeting-section {
+  padding: 20px 20px 8px;
+}
+
+.greeting-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #253746;
+  line-height: 1.3;
+}
+
+.greeting-subtitle {
+  font-size: 13.5px;
+  color: #667085;
+  margin-top: 4px;
+}
+
+/* ============================================================
+   LEVEL + STREAK CARDS
+   ============================================================ */
+.stats-row {
+  display: flex;
+  gap: 12px;
+  padding: 12px 20px;
+}
+
+.stat-card {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Level card */
+.level-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #e8f7f1;
+  border: 3px solid #59c89b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 800;
+  color: #59c89b;
+  flex-shrink: 0;
+}
+
+.stat-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.stat-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+.stat-xp {
+  font-size: 17px;
+  font-weight: 800;
+  color: #253746;
+  line-height: 1.2;
+}
+
+.xp-bar-track {
+  width: 100%;
+  height: 5px;
+  background: #e8f7f1;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 3px 0 1px;
+}
+
+.xp-bar-fill {
+  height: 100%;
+  background: #59c89b;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+.stat-sublabel {
+  font-size: 10px;
+  color: #98a2b3;
+}
+
+/* Streak card */
+.streak-card {
+  background: #fff8e1;
+}
+
+.streak-flame {
+  font-size: 30px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.streak-card .stat-xp {
+  color: #e08c00;
+}
+
+/* ============================================================
+   MOTIVATIONAL QUOTE
+   ============================================================ */
+.quote-card {
+  margin: 4px 20px 20px;
+  background: #f0faf5;
+  border-left: 4px solid #59c89b;
+  border-radius: 16px;
+  padding: 16px 18px;
+  list-style: none;
+}
+
+.quote-card p {
+  font-size: 13.5px;
+  color: #3d5a6c;
+  line-height: 1.65;
+  font-style: italic;
+  text-align: center;
+}
+
+/* ============================================================
+   CURRENT MISSION CARD
+   ============================================================ */
+.mission-card {
+  margin: 0 20px 22px;
+  background: linear-gradient(145deg, #2e6b58, #3d8a72);
+  border-radius: 26px;
+  padding: 24px 22px 22px;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.mission-card::after {
+  content: "";
+  position: absolute;
+  right: -30px;
+  top: -30px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.mission-tag {
+  display: inline-block;
+  background: #59c89b;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  border-radius: 20px;
+  padding: 3px 10px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.mission-title {
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.mission-goal {
+  font-size: 13px;
+  opacity: 0.85;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.mission-goal-icon {
+  font-size: 14px;
+}
+
+.mission-desc {
+  font-size: 13px;
+  opacity: 0.8;
+  line-height: 1.55;
+  margin-bottom: 18px;
+}
+
+.mission-btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 50px;
+  background: #ffffff;
+  color: #2e6b58;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.2px;
+  transition: opacity 0.2s ease;
+}
+
+.mission-btn:active {
+  opacity: 0.88;
+}
+
+/* ============================================================
+   SHARED SECTION BLOCK
+   ============================================================ */
+.section-block {
+  margin: 0 20px 24px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #253746;
+}
+
+.view-all-btn {
+  background: none;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: #59c89b;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* ============================================================
+   TODAY'S TASKS
+   ============================================================ */
+.task-add-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f4f7f9;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  border: 1.5px dashed #d1d9e0;
+}
+
+.task-add-icon {
+  font-size: 15px;
+  color: #98a2b3;
+}
+
+.task-add-placeholder {
+  font-size: 13.5px;
+  color: #b0bec5;
+}
+
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 14px 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.task-check {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  border: 2px solid #d1d9e0;
+  flex-shrink: 0;
+  background: #ffffff;
+}
+
+.task-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.task-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #253746;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.task-time {
+  font-size: 12px;
+  color: #98a2b3;
+}
+
+.task-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  border-radius: 20px;
+  padding: 4px 10px;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.task-tag.study {
+  background: #e8f0fe;
+  color: #4a6cf7;
+}
+
+.task-tag.selfcare {
+  background: #fce8f3;
+  color: #d44f99;
+}
+
+/* ============================================================
+   GARDEN PROGRESS
+   ============================================================ */
+.garden-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 20px 18px 18px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.garden-plant-bg {
+  background: linear-gradient(180deg, #f0faf5 0%, #fafff7 100%);
+  border-radius: 18px;
+  padding: 20px 0 10px;
+  margin-bottom: 14px;
+  min-height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.garden-plant-img {
+  width: 110px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 12px rgba(89, 200, 155, 0.25));
+}
+
+.garden-message-bubble {
+  background: #f0faf5;
+  border-radius: 16px;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+}
+
+.garden-message-bubble p {
+  font-size: 13px;
+  color: #3d5a6c;
+  line-height: 1.55;
+}
+
+.garden-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.garden-btn {
+  flex: 1;
+  padding: 11px 10px;
+  border-radius: 50px;
+  border: 2px solid #59c89b;
+  background: #ffffff;
+  color: #59c89b;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.garden-btn.gift-btn {
+  background: #59c89b;
+  color: #ffffff;
+  border-color: #59c89b;
+}
+
+.garden-btn:active {
+  opacity: 0.85;
+}
+
+/* ============================================================
+   MOOD SELECTION
+   ============================================================ */
+.mood-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.mood-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #ffffff;
+  border: 1.5px solid #f0f4f8;
+  border-radius: 18px;
+  padding: 18px 12px;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.mood-card:active,
+.mood-card:hover {
+  border-color: #59c89b;
+  box-shadow: 0 4px 14px rgba(89, 200, 155, 0.18);
+}
+
+.mood-emoji {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.mood-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #253746;
+}
+
+/* ============================================================
+   WEEKLY PRODUCTIVITY
+   ============================================================ */
+.productivity-trend {
+  font-size: 12px;
+  font-weight: 600;
+  color: #59c89b;
+}
+
+.chart-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px 16px 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 100px;
+  gap: 6px;
+}
+
+.bar-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  height: 100%;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.bar-fill {
+  width: 100%;
+  background: linear-gradient(180deg, #59c89b, #7ed6c3);
+  border-radius: 6px 6px 0 0;
+  min-height: 8px;
+  transition: height 0.4s ease;
+}
+
+.bar-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #98a2b3;
+}
+
+/* ============================================================
+   UPCOMING DEADLINES
+   ============================================================ */
+.deadline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.deadline-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 14px 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border-left: 4px solid #d1d9e0;
+}
+
+.deadline-card.urgent {
+  border-left-color: #f04438;
+  background: #fff8f8;
+}
+
+.deadline-icon {
+  font-size: 22px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.deadline-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.deadline-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #253746;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.deadline-meta {
+  font-size: 12px;
+  color: #98a2b3;
+}
+
+.deadline-meta.urgent-meta {
+  color: #f04438;
+  font-weight: 600;
+}
+
+.deadline-arrow {
+  font-size: 20px;
+  color: #b0bec5;
+  font-weight: 400;
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   ACHIEVEMENTS
+   ============================================================ */
+.achievements-row {
+  display: flex;
+  gap: 10px;
+}
+
+.achievement-card {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 16px 10px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.achievement-card.locked {
+  background: #f4f7f9;
+  box-shadow: none;
+}
+
+.achievement-icon {
+  font-size: 26px;
+  line-height: 1;
+  margin-bottom: 2px;
+}
+
+.achievement-icon.locked-icon {
+  opacity: 0.4;
+  filter: grayscale(1);
+}
+
+.achievement-name {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  color: #253746;
+  text-transform: uppercase;
+}
+
+.achievement-name.locked-text {
+  color: #b0bec5;
+}
+
+.achievement-desc {
+  font-size: 11px;
+  color: #98a2b3;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* ============================================================
+   BOTTOM NAVIGATION
+   ============================================================ */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 390px;
+  background: #ffffff;
+  border-top: 1px solid #f0f4f8;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 0 12px;
+  z-index: 200;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 12px;
+  transition: background 0.15s;
+}
+
+.nav-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.nav-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+.nav-item.active .nav-label {
+  color: #59c89b;
+}
+
+.nav-item.active .nav-icon {
+  filter: none;
+}
+
+.nav-item:hover {
+  background: #f0faf5;
+}

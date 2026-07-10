@@ -1,0 +1,469 @@
+/* ============================================================
+   Statistics.css — Bloom Design System
+   Mobile-first · 390px base · Plain CSS
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Root container ── */
+.statistics {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f8fafc;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #253746;
+  padding-bottom: 90px;
+  overflow-x: hidden;
+}
+
+/* ============================================================
+   TOP BAR
+   ============================================================ */
+.stats-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 12px;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #f0f4f8;
+}
+
+.stats-topbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stats-topbar-logo-icon {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.stats-topbar-logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #59c89b;
+  letter-spacing: -0.3px;
+}
+
+.stats-topbar-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #253746;
+  letter-spacing: 0.2px;
+}
+
+/* ============================================================
+   PAGE HEADING
+   ============================================================ */
+.stats-heading-section {
+  padding: 20px 20px 4px;
+}
+
+.stats-page-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #253746;
+}
+
+.stats-page-subtitle {
+  font-size: 13.5px;
+  color: #667085;
+  margin-top: 4px;
+}
+
+/* ============================================================
+   SHARED SECTION BLOCK
+   ============================================================ */
+.stats-section {
+  margin: 20px 20px 0;
+}
+
+.stats-section-title {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: #98a2b3;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+/* ============================================================
+   SUMMARY CARDS GRID
+   ============================================================ */
+.stats-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.stats-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 18px 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stats-card-icon {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.stats-card-value {
+  font-size: 28px;
+  font-weight: 800;
+  color: #253746;
+  line-height: 1;
+}
+
+.stats-card-value.accent-green {
+  color: #10b981;
+}
+
+.stats-card-value.accent-amber {
+  color: #f59e0b;
+}
+
+.stats-card-value.accent-teal {
+  color: #2e6b58;
+}
+
+.stats-card-value.accent-violet {
+  color: #7c5cbf;
+}
+
+.stats-card-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+/* ============================================================
+   COMPLETION PROGRESS CARD
+   ============================================================ */
+.stats-completion-card {
+  background: linear-gradient(145deg, #2e6b58, #3d8a72);
+  border-radius: 24px;
+  padding: 22px 20px;
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(46, 107, 88, 0.28);
+  position: relative;
+  overflow: hidden;
+}
+
+.stats-completion-card::after {
+  content: "";
+  position: absolute;
+  right: -30px;
+  top: -30px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.stats-completion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.stats-completion-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  opacity: 0.85;
+  text-transform: uppercase;
+}
+
+.stats-completion-pct {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.stats-completion-sub {
+  font-size: 13px;
+  opacity: 0.75;
+  margin-top: 2px;
+}
+
+.stats-completion-track {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 14px;
+}
+
+.stats-completion-fill {
+  height: 100%;
+  background: #ffffff;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+/* ============================================================
+   XP / LEVEL CARD
+   ============================================================ */
+.stats-xp-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 20px 18px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.stats-xp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.stats-xp-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #253746;
+}
+
+.stats-level-badge {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e8f7f1;
+  border: 3px solid #59c89b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 800;
+  color: #59c89b;
+  flex-shrink: 0;
+}
+
+.stats-xp-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.stats-xp-value {
+  font-size: 32px;
+  font-weight: 800;
+  color: #253746;
+}
+
+.stats-xp-unit {
+  font-size: 14px;
+  font-weight: 600;
+  color: #98a2b3;
+}
+
+.stats-xp-bar-track {
+  width: 100%;
+  height: 7px;
+  background: #e8f7f1;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.stats-xp-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #59c89b, #3d8a72);
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.stats-xp-next-level {
+  font-size: 11.5px;
+  color: #98a2b3;
+}
+
+/* ============================================================
+   FOCUS STATS ROW
+   ============================================================ */
+.stats-focus-row {
+  display: flex;
+  gap: 12px;
+}
+
+.stats-focus-card {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 18px 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stats-focus-icon {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.stats-focus-value {
+  font-size: 26px;
+  font-weight: 800;
+  color: #253746;
+  line-height: 1;
+}
+
+.stats-focus-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+/* ============================================================
+   COMPLETION BAR CHART (task breakdown)
+   ============================================================ */
+.stats-chart-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 18px 16px 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.stats-chart-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stats-chart-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.stats-chart-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stats-chart-item-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #253746;
+}
+
+.stats-chart-item-count {
+  font-size: 13px;
+  font-weight: 700;
+  color: #667085;
+}
+
+.stats-bar-track {
+  width: 100%;
+  height: 8px;
+  background: #f0f4f8;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.stats-bar-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.stats-bar-fill.fill-green {
+  background: #10b981;
+}
+
+.stats-bar-fill.fill-amber {
+  background: #f59e0b;
+}
+
+.stats-bar-fill.fill-teal {
+  background: #2e6b58;
+}
+
+/* ============================================================
+   LOADING STATE
+   ============================================================ */
+.stats-loading {
+  text-align: center;
+  padding: 48px 20px;
+  color: #98a2b3;
+  font-size: 15px;
+}
+
+/* ============================================================
+   BOTTOM NAVIGATION
+   ============================================================ */
+.stats-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 390px;
+  background: #ffffff;
+  border-top: 1px solid #f0f4f8;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 0 12px;
+  z-index: 200;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.stats-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 12px;
+  transition: background 0.15s;
+}
+
+.stats-nav-item:hover {
+  background: #f0faf5;
+}
+
+.stats-nav-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.stats-nav-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+.stats-nav-item.active .stats-nav-label {
+  color: #59c89b;
+}

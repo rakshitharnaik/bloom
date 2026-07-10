@@ -1,0 +1,706 @@
+/* ============================================================
+   Rewards.css — Bloom Design System
+   Mobile-first · 390px base · Plain CSS
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Root container ── */
+.rewards-screen {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f8fafc;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #253746;
+  padding-bottom: 90px;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ============================================================
+   TOP BAR
+   ============================================================ */
+.rewards-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 12px;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #f0f4f8;
+}
+
+.rewards-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rewards-logo-icon {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.rewards-logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #59c89b;
+  letter-spacing: -0.3px;
+}
+
+.rewards-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rewards-coin-badge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #e8f7f1;
+  border: 1.5px solid #59c89b;
+  border-radius: 20px;
+  padding: 5px 12px;
+}
+
+.rewards-coin-icon {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.rewards-coin-value {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2e6b58;
+}
+
+.rewards-settings-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: background 0.15s;
+}
+
+.rewards-settings-btn:hover {
+  background: #f0faf5;
+}
+
+.rewards-settings-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* ============================================================
+   LEVEL CARD
+   ============================================================ */
+.rewards-level-card {
+  background: #ffffff;
+  border-radius: 22px;
+  margin: 16px 20px 0;
+  padding: 20px 20px 18px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.rewards-level-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.rewards-level-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rewards-current-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #59c89b;
+  text-transform: uppercase;
+}
+
+.rewards-level-num {
+  font-size: 26px;
+  font-weight: 800;
+  color: #253746;
+  line-height: 1.2;
+}
+
+.rewards-progress-label {
+  font-size: 12px;
+  color: #98a2b3;
+  margin-top: 2px;
+}
+
+/* Coin badge inside level card */
+.rewards-level-coin-badge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #e8f7f1;
+  border: 1.5px solid #59c89b;
+  border-radius: 20px;
+  padding: 6px 14px;
+  align-self: flex-start;
+}
+
+.rewards-lc-icon {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.rewards-lc-value {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2e6b58;
+}
+
+/* XP bar row */
+.rewards-xp-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rewards-xp-track {
+  flex: 1;
+  height: 8px;
+  background: #e8f7f1;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.rewards-xp-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #59c89b, #7ed6c3);
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+.rewards-xp-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #59c89b;
+  white-space: nowrap;
+}
+
+/* ============================================================
+   SHARED SECTION
+   ============================================================ */
+.rewards-section {
+  margin: 24px 20px 0;
+}
+
+.rewards-section-last {
+  margin-bottom: 8px;
+}
+
+.rewards-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.rewards-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #253746;
+  margin-bottom: 14px;
+}
+
+.rewards-section-header .rewards-section-title {
+  margin-bottom: 0;
+}
+
+.rewards-view-all {
+  background: none;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: #59c89b;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* ============================================================
+   CHALLENGE CARDS
+   ============================================================ */
+.rewards-challenge-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 16px 16px 14px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  border-left: 4px solid transparent;
+}
+
+.rewards-challenge-daily {
+  border-left-color: #59c89b;
+}
+
+.rewards-challenge-weekly {
+  border-left-color: #a89bff;
+}
+
+.rewards-challenge-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+/* Challenge icon circle */
+.rewards-challenge-icon-wrap {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.rewards-challenge-icon-daily {
+  background: #e8f7f1;
+}
+
+.rewards-challenge-icon-weekly {
+  background: #ede9fe;
+}
+
+.rewards-challenge-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rewards-challenge-type {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.rewards-type-daily {
+  color: #59c89b;
+}
+
+.rewards-type-weekly {
+  color: #a89bff;
+}
+
+.rewards-challenge-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #253746;
+  line-height: 1.3;
+}
+
+.rewards-challenge-count {
+  font-size: 13px;
+  font-weight: 700;
+  color: #667085;
+  flex-shrink: 0;
+}
+
+/* Challenge progress bar */
+.rewards-challenge-bar-track {
+  width: 100%;
+  height: 6px;
+  background: #f0f4f8;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.rewards-challenge-bar-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+.rewards-bar-daily {
+  background: linear-gradient(90deg, #59c89b, #7ed6c3);
+}
+
+.rewards-bar-weekly {
+  background: linear-gradient(90deg, #a89bff, #c4bcff);
+}
+
+/* ============================================================
+   BADGES & MILESTONES
+   ============================================================ */
+.rewards-badges-row {
+  display: flex;
+  gap: 14px;
+  justify-content: flex-start;
+  margin-bottom: 16px;
+}
+
+.rewards-badge-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.rewards-badge-circle {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+.rewards-badge-unlocked .rewards-badge-circle {
+  background: linear-gradient(145deg, #59c89b, #7ed6c3);
+  box-shadow: 0 4px 14px rgba(89, 200, 155, 0.35);
+}
+
+.rewards-badge-locked .rewards-badge-circle {
+  background: #e8ecf0;
+  box-shadow: none;
+}
+
+.rewards-badge-locked .rewards-badge-icon {
+  filter: grayscale(1);
+  opacity: 0.5;
+}
+
+.rewards-badge-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #667085;
+  text-align: center;
+  line-height: 1.3;
+}
+
+/* Milestone card */
+.rewards-milestone-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 14px 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 10px;
+}
+
+.rewards-milestone-icon-wrap {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #253746;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.rewards-milestone-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.rewards-milestone-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #253746;
+}
+
+.rewards-milestone-date {
+  font-size: 11.5px;
+  color: #98a2b3;
+}
+
+.rewards-milestone-check {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #e8f7f1;
+  border: 2px solid #59c89b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 800;
+  color: #59c89b;
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   BLOOM STORE
+   ============================================================ */
+/* Mystery chest hero card */
+.rewards-mystery-card {
+  background: linear-gradient(145deg, #2e6b58, #3d8a72);
+  border-radius: 22px;
+  padding: 22px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 16px;
+  position: relative;
+  overflow: hidden;
+  min-height: 140px;
+}
+
+.rewards-mystery-card::after {
+  content: "";
+  position: absolute;
+  right: -28px;
+  top: -28px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.07);
+  pointer-events: none;
+}
+
+.rewards-mystery-text {
+  flex: 1;
+  z-index: 1;
+}
+
+.rewards-mystery-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+
+.rewards-mystery-sub {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.82);
+  margin-bottom: 16px;
+  line-height: 1.45;
+}
+
+.rewards-mystery-graphic {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-60%);
+  font-size: 52px;
+  opacity: 0.28;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.rewards-mystery-chest-icon {
+  display: block;
+}
+
+.rewards-claim-btn {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 11px 24px;
+  border: 2px solid #ffffff;
+  border-radius: 50px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.2px;
+  transition: background 0.2s, color 0.2s;
+  z-index: 1;
+  position: relative;
+}
+
+.rewards-claim-btn:hover {
+  background: #ffffff;
+  color: #2e6b58;
+}
+
+/* Store grid */
+.rewards-store-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.rewards-store-card {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Thumbnail area */
+.rewards-store-thumb {
+  width: 100%;
+  aspect-ratio: 1 / 0.9;
+  overflow: hidden;
+  background: #f0f4f8;
+}
+
+.rewards-store-thumb-inner {
+  width: 100%;
+  height: 100%;
+}
+
+.rewards-thumb-image {
+  background: linear-gradient(135deg, #e8f7f1 0%, #d0f0e4 50%, #b8e8d5 100%);
+  background-image:
+    radial-gradient(circle at 25% 30%, #59c89b44 0%, transparent 40%),
+    radial-gradient(circle at 70% 65%, #7ed6c344 0%, transparent 40%),
+    repeating-linear-gradient(
+      45deg,
+      #59c89b22 0px,
+      #59c89b22 4px,
+      transparent 4px,
+      transparent 14px
+    );
+}
+
+.rewards-thumb-pack {
+  background: linear-gradient(135deg, #f0f4f8 0%, #e8ecf4 100%);
+  background-image:
+    linear-gradient(
+      180deg,
+      #ffffff 0%,
+      #f0f4f8 100%
+    );
+  position: relative;
+}
+
+/* Store card body */
+.rewards-store-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #253746;
+  padding: 10px 12px 4px;
+  line-height: 1.3;
+}
+
+.rewards-store-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px 12px;
+}
+
+.rewards-store-price {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rewards-store-coin {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.rewards-store-price-val {
+  font-size: 14px;
+  font-weight: 700;
+  color: #2e6b58;
+}
+
+.rewards-store-buy-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: #e8f7f1;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.rewards-store-buy-btn:hover {
+  background: #59c89b;
+}
+
+/* ============================================================
+   BOTTOM NAVIGATION
+   ============================================================ */
+.rewards-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 390px;
+  background: #ffffff;
+  border-top: 1px solid #f0f4f8;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 0 12px;
+  z-index: 200;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.rewards-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 12px;
+  transition: background 0.15s;
+}
+
+.rewards-nav-item:hover {
+  background: #f0faf5;
+}
+
+.rewards-nav-active {
+  background: #e8f7f1;
+}
+
+.rewards-nav-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.rewards-nav-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #98a2b3;
+  text-transform: uppercase;
+}
+
+.rewards-nav-label-active {
+  color: #59c89b;
+}
