@@ -46,9 +46,9 @@ const milestones = [
   {
     id: 1,
     icon: "🏁",
-    title: "100 Tasks Done",
-    date: "Unlocked on Oct 24, 2023",
-    done: true,
+    title: "10 Tasks Completed",
+    date: "Complete 10 tasks to unlock.",
+    done: false,
   },
 ];
 
